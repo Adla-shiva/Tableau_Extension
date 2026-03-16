@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sheet Filter Extension</title>
+    <script src="https://extensions.tableauusercontent.com/resources/tableau.extensions.1.latest.js"></script>
+    <script src="script.js"></script>
+    <style>
+        body { font-family: sans-serif; margin: 10px; }
+        select, input { margin: 5px; }
+    </style>
+</head>
+<body>
+<h2>Sheet Filter Extension</h2>
+
+<label for="worksheetSelect">Select Worksheet:</label>
+<select id="worksheetSelect"></select><br>
+
+<label for="fieldSelect">Select Field:</label>
+<select id="fieldSelect"></select><br>
+
+<div id="filterUI"></div><br>
+
+<button id="applyFilter">Apply Filter</button>
+
+<div id="status"></div>
+</body>
+</html>
